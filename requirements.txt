@@ -1,0 +1,7 @@
+# Python 3.12. Analysis and simulation (no network access, no credentials):
+numpy==1.26.4
+scipy==1.13.1
+# Figures:
+matplotlib==3.8.4
+# Only for new judge calls (judgebench/run_panel.py); the Converse API needs 1.34.116 or later:
+boto3>=1.34.116

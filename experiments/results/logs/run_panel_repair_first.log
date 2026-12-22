@@ -1,0 +1,20 @@
+[nova-2-lite      ]     8/8 ok=8 err=0 noparse=0 throttle=0 tok_in=3,062 tok_out=18,822     35s
+[claude-haiku-4.5 ]    11/11 ok=11 err=0 noparse=3 throttle=0 tok_in=19,271 tok_out=96,191     61s
+DONE claude-haiku-4.5: 11/11 ok, 0 errors, 3 unparsed, in=19,271 out=96,191 tokens, 61s
+DONE nova-2-lite: 8/8 ok, 0 errors, 0 unparsed, in=3,062 out=18,822 tokens, 60s
+[mistral-large-3  ]    17/17 ok=17 err=0 noparse=0 throttle=0 tok_in=5,979 tok_out=65,842    112s
+[deepseek-v3.2    ]    15/15 ok=15 err=0 noparse=0 throttle=0 tok_in=5,070 tok_out=60,582    187s
+[gpt-oss-120b     ]   100/148 ok=100 err=0 noparse=5 throttle=0 tok_in=134,285 tok_out=536,340    191s
+[glm-4.7          ]    43/43 ok=43 err=0 noparse=0 throttle=0 tok_in=13,360 tok_out=172,725    204s
+[gemma-3-27b      ]    21/21 ok=21 err=0 noparse=0 throttle=0 tok_in=5,365 tok_out=114,580    275s
+[gpt-oss-120b     ]   148/148 ok=148 err=0 noparse=8 throttle=0 tok_in=179,603 tok_out=813,635    360s
+DONE gpt-oss-120b: 148/148 ok, 0 errors, 8 unparsed, in=179,603 out=813,635 tokens, 360s
+DONE mistral-large-3: 17/17 ok, 0 errors, 0 unparsed, in=5,979 out=65,842 tokens, 360s
+DONE deepseek-v3.2: 15/15 ok, 0 errors, 0 unparsed, in=5,070 out=60,582 tokens, 360s
+[qwen3-next-80b   ]   100/292 ok=100 err=0 noparse=0 throttle=0 tok_in=163,061 tok_out=616,666    403s
+[qwen3-next-80b   ]   200/292 ok=200 err=0 noparse=8 throttle=0 tok_in=263,033 tok_out=1,336,916    789s
+[qwen3-next-80b   ]   292/292 ok=292 err=0 noparse=19 throttle=0 tok_in=349,371 tok_out=2,007,302   1242s
+DONE qwen3-next-80b: 292/292 ok, 0 errors, 19 unparsed, in=349,371 out=2,007,302 tokens, 1242s
+DONE gemma-3-27b: 21/21 ok, 0 errors, 0 unparsed, in=5,365 out=114,580 tokens, 1242s
+DONE glm-4.7: 43/43 ok, 0 errors, 0 unparsed, in=13,360 out=172,725 tokens, 1242s
+exit=0

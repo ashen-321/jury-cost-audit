@@ -1,0 +1,26 @@
+DONE claude-sonnet-5.5: 0/0 ok, 0 errors, 0 unparsed, in=0 out=0 tokens, 0s
+[gpt-6.1-sol      ]   100/255 ok=100 err=0 noparse=0 throttle=0 tok_in=39,120 tok_out=31,286     53s
+[gpt-6.1-sol      ]   200/255 ok=200 err=0 noparse=0 throttle=0 tok_in=79,219 tok_out=64,483     98s
+[glm-5            ]   100/897 ok=100 err=0 noparse=0 throttle=0 tok_in=134,993 tok_out=193,229    109s
+[kimi-k2.5        ]   100/804 ok=100 err=0 noparse=8 throttle=0 tok_in=90,046 tok_out=167,583    123s
+[gpt-6.1-sol      ]   255/255 ok=255 err=0 noparse=0 throttle=0 tok_in=93,963 tok_out=90,560    140s
+DONE gpt-6.1-sol: 255/255 ok, 0 errors, 0 unparsed, in=93,963 out=90,560 tokens, 140s
+[glm-5            ]   200/897 ok=200 err=0 noparse=0 throttle=0 tok_in=221,487 tok_out=315,522    163s
+[kimi-k2.5        ]   200/804 ok=200 err=0 noparse=11 throttle=0 tok_in=166,269 tok_out=267,055    170s
+[glm-5            ]   300/897 ok=300 err=0 noparse=0 throttle=0 tok_in=291,742 tok_out=401,106    210s
+[kimi-k2.5        ]   300/804 ok=300 err=0 noparse=11 throttle=0 tok_in=240,421 tok_out=342,177    213s
+[glm-5            ]   400/897 ok=400 err=0 noparse=0 throttle=0 tok_in=363,410 tok_out=477,658    250s
+[kimi-k2.5        ]   400/804 ok=400 err=0 noparse=11 throttle=0 tok_in=321,662 tok_out=450,507    279s
+[glm-5            ]   500/897 ok=500 err=0 noparse=0 throttle=0 tok_in=441,970 tok_out=575,453    303s
+[kimi-k2.5        ]   500/804 ok=500 err=0 noparse=12 throttle=0 tok_in=394,619 tok_out=539,645    334s
+[glm-5            ]   600/897 ok=600 err=0 noparse=0 throttle=0 tok_in=518,489 tok_out=667,591    353s
+[kimi-k2.5        ]   600/804 ok=600 err=0 noparse=13 throttle=0 tok_in=465,365 tok_out=656,753    401s
+[glm-5            ]   700/897 ok=700 err=0 noparse=2 throttle=0 tok_in=594,893 tok_out=798,284    430s
+[kimi-k2.5        ]   700/804 ok=700 err=0 noparse=15 throttle=0 tok_in=547,695 tok_out=791,932    478s
+[glm-5            ]   800/897 ok=800 err=0 noparse=3 throttle=0 tok_in=681,836 tok_out=1,010,153    540s
+[kimi-k2.5        ]   800/804 ok=800 err=0 noparse=23 throttle=0 tok_in=657,397 tok_out=1,004,459    601s
+[kimi-k2.5        ]   804/804 ok=804 err=0 noparse=26 throttle=0 tok_in=666,327 tok_out=1,024,147    652s
+DONE kimi-k2.5: 804/804 ok, 0 errors, 26 unparsed, in=666,327 out=1,024,147 tokens, 652s
+[glm-5            ]   897/897 ok=897 err=0 noparse=3 throttle=0 tok_in=787,250 tok_out=1,190,016    654s
+DONE glm-5: 897/897 ok, 0 errors, 3 unparsed, in=787,250 out=1,190,016 tokens, 654s
+exit=0

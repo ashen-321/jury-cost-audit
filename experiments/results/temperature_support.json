@@ -1,0 +1,14 @@
+{
+ "gpt-6.1-sol": "provider default (temperature rejected)",
+ "claude-sonnet-5.5": "provider default (temperature rejected)",
+ "kimi-k2.5": "temperature 0",
+ "glm-5": "temperature 0",
+ "deepseek-v3.2": "temperature 0",
+ "mistral-large-3": "temperature 0",
+ "qwen3-next-80b": "temperature 0",
+ "claude-haiku-4.5": "temperature 0",
+ "gpt-oss-120b": "temperature 0",
+ "glm-4.7": "temperature 0",
+ "nova-2-lite": "temperature 0",
+ "gemma-3-27b": "temperature 0"
+}

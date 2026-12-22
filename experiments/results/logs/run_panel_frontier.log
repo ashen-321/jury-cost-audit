@@ -1,0 +1,51 @@
+[claude-sonnet-5.5]   100/1787 ok=100 err=0 noparse=1 throttle=0 tok_in=164,882 tok_out=39,015     45s
+[gpt-6.1-sol      ]   100/1787 ok=100 err=0 noparse=0 throttle=0 tok_in=13,873 tok_out=22,193     53s
+[glm-5            ]   100/1707 ok=100 err=0 noparse=0 throttle=0 tok_in=101,596 tok_out=75,005     66s
+[kimi-k2.5        ]   100/1707 ok=100 err=0 noparse=0 throttle=0 tok_in=103,774 tok_out=82,308     68s
+[claude-sonnet-5.5]   200/1787 ok=200 err=0 noparse=2 throttle=0 tok_in=332,253 tok_out=80,467     70s
+[gpt-6.1-sol      ]   200/1787 ok=200 err=0 noparse=0 throttle=0 tok_in=25,687 tok_out=44,314     90s
+[claude-sonnet-5.5]   300/1787 ok=300 err=0 noparse=2 throttle=0 tok_in=468,562 tok_out=114,408     91s
+[glm-5            ]   200/1707 ok=200 err=0 noparse=0 throttle=0 tok_in=202,408 tok_out=146,394    106s
+[kimi-k2.5        ]   200/1707 ok=200 err=0 noparse=2 throttle=0 tok_in=211,113 tok_out=175,112    118s
+[gpt-6.1-sol      ]   300/1787 ok=300 err=0 noparse=0 throttle=0 tok_in=47,168 tok_out=63,953    119s
+[claude-sonnet-5.5]   400/1787 ok=400 err=0 noparse=2 throttle=0 tok_in=665,264 tok_out=175,857    126s
+[claude-sonnet-5.5]   500/1787 ok=500 err=0 noparse=2 throttle=0 tok_in=832,604 tok_out=229,237    154s
+[glm-5            ]   300/1707 ok=300 err=0 noparse=0 throttle=0 tok_in=300,791 tok_out=222,952    158s
+[kimi-k2.5        ]   300/1707 ok=300 err=0 noparse=2 throttle=0 tok_in=311,204 tok_out=248,685    162s
+[gpt-6.1-sol      ]   400/1787 ok=400 err=0 noparse=0 throttle=0 tok_in=57,354 tok_out=95,912    164s
+[claude-sonnet-5.5]   600/1787 ok=600 err=0 noparse=2 throttle=0 tok_in=1,010,714 tok_out=276,385    181s
+[gpt-6.1-sol      ]   500/1787 ok=500 err=0 noparse=0 throttle=0 tok_in=70,840 tok_out=123,125    201s
+[claude-sonnet-5.5]   700/1787 ok=700 err=0 noparse=2 throttle=0 tok_in=1,200,881 tok_out=343,919    216s
+[glm-5            ]   400/1707 ok=400 err=0 noparse=1 throttle=0 tok_in=439,440 tok_out=338,579    234s
+[gpt-6.1-sol      ]   600/1787 ok=600 err=0 noparse=0 throttle=0 tok_in=79,596 tok_out=149,822    234s
+[kimi-k2.5        ]   400/1707 ok=400 err=0 noparse=2 throttle=0 tok_in=451,807 tok_out=377,775    235s
+[claude-sonnet-5.5]   800/1787 ok=800 err=0 noparse=2 throttle=0 tok_in=1,385,420 tok_out=419,388    255s
+[gpt-6.1-sol      ]   700/1787 ok=700 err=0 noparse=0 throttle=0 tok_in=90,598 tok_out=179,856    276s
+[kimi-k2.5        ]   500/1707 ok=500 err=0 noparse=3 throttle=0 tok_in=558,900 tok_out=487,243    297s
+[claude-sonnet-5.5]   900/1787 ok=900 err=0 noparse=3 throttle=0 tok_in=1,575,361 tok_out=517,824    300s
+[glm-5            ]   500/1707 ok=500 err=0 noparse=2 throttle=0 tok_in=557,545 tok_out=444,229    305s
+[gpt-6.1-sol      ]   800/1787 ok=800 err=0 noparse=0 throttle=0 tok_in=101,068 tok_out=208,119    317s
+[claude-sonnet-5.5]  1000/1787 ok=1000 err=0 noparse=3 throttle=0 tok_in=1,715,387 tok_out=587,484    337s
+[claude-sonnet-5.5]  1100/1787 ok=1100 err=0 noparse=3 throttle=0 tok_in=1,821,829 tok_out=625,844    362s
+[gpt-6.1-sol      ]   900/1787 ok=900 err=0 noparse=0 throttle=0 tok_in=112,622 tok_out=244,612    363s
+[kimi-k2.5        ]   600/1707 ok=600 err=0 noparse=3 throttle=0 tok_in=686,344 tok_out=599,306    369s
+[claude-sonnet-5.5]  1200/1787 ok=1200 err=0 noparse=3 throttle=0 tok_in=1,924,699 tok_out=666,227    388s
+[glm-5            ]   600/1707 ok=600 err=0 noparse=2 throttle=0 tok_in=687,602 tok_out=593,957    401s
+[claude-sonnet-5.5]  1300/1787 ok=1300 err=0 noparse=3 throttle=0 tok_in=2,029,276 tok_out=707,683    412s
+[gpt-6.1-sol      ]  1000/1787 ok=1000 err=0 noparse=0 throttle=0 tok_in=163,228 tok_out=281,331    415s
+[claude-sonnet-5.5]  1400/1787 ok=1400 err=0 noparse=3 throttle=0 tok_in=2,140,236 tok_out=773,355    444s
+[kimi-k2.5        ]   700/1707 ok=700 err=0 noparse=5 throttle=0 tok_in=820,836 tok_out=736,392    445s
+[gpt-6.1-sol      ]  1100/1787 ok=1100 err=0 noparse=0 throttle=0 tok_in=219,770 tok_out=305,606    454s
+[claude-sonnet-5.5]  1500/1787 ok=1500 err=0 noparse=3 throttle=0 tok_in=2,242,749 tok_out=816,922    468s
+[gpt-6.1-sol      ]  1200/1787 ok=1200 err=0 noparse=0 throttle=0 tok_in=270,413 tok_out=329,691    494s
+[claude-sonnet-5.5]  1600/1787 ok=1600 err=0 noparse=3 throttle=0 tok_in=2,340,355 tok_out=877,337    500s
+[glm-5            ]   700/1707 ok=700 err=0 noparse=2 throttle=0 tok_in=821,703 tok_out=780,348    503s
+[kimi-k2.5        ]   800/1707 ok=800 err=0 noparse=7 throttle=0 tok_in=942,710 tok_out=851,671    522s
+[gpt-6.1-sol      ]  1300/1787 ok=1300 err=0 noparse=0 throttle=0 tok_in=314,205 tok_out=353,327    531s
+[claude-sonnet-5.5]  1700/1787 ok=1700 err=0 noparse=3 throttle=0 tok_in=2,453,843 tok_out=965,669    540s
+[gpt-6.1-sol      ]  1400/1787 ok=1400 err=0 noparse=0 throttle=0 tok_in=349,898 tok_out=385,433    578s
+[claude-sonnet-5.5]  1787/1787 ok=1787 err=0 noparse=3 throttle=0 tok_in=2,576,268 tok_out=1,045,632    587s
+DONE claude-sonnet-5.5: 1787/1787 ok, 0 errors, 3 unparsed, in=2,576,268 out=1,045,632 tokens, 587s
+[gpt-6.1-sol      ]  1500/1787 ok=1500 err=0 noparse=0 throttle=0 tok_in=393,671 tok_out=411,905    610s
+[glm-5            ]   800/1707 ok=800 err=0 noparse=4 throttle=0 tok_in=960,324 tok_out=971,196    614s
+[kimi-k2.5        ]   900/1707 ok=900 err=0 noparse=11 throttle=0 tok_in=1,078,166 tok_out=1,001,877    616s

@@ -1,0 +1,87 @@
+{
+ "_source": "AWS Price List bulk files, us-east-1: AmazonBedrock (publication 2026-11-11) and AmazonBedrockFoundationModels (publication 2026-11-09). USD per 1M tokens for the endpoint used in the run (global profile where one was used, otherwise US geo or on-demand). Cache reads are priced at the input rate here (an upper bound).",
+ "gpt-6.1-sol": {
+  "in": 2.0,
+  "out": 10.0,
+  "vendor": "OpenAI",
+  "model_id": "global.openai.gpt-6.1-sol",
+  "version": "gpt-6.1-sol"
+ },
+ "claude-sonnet-5.5": {
+  "in": 2.0,
+  "out": 10.0,
+  "vendor": "Anthropic",
+  "model_id": "global.anthropic.claude-sonnet-5-5",
+  "version": "claude-sonnet-5-5"
+ },
+ "kimi-k2.5": {
+  "in": 0.6,
+  "out": 3.0,
+  "vendor": "Moonshot",
+  "model_id": "moonshotai.kimi-k2.5",
+  "version": "kimi-k2.5"
+ },
+ "glm-5": {
+  "in": 1.0,
+  "out": 3.2,
+  "vendor": "Zhipu",
+  "model_id": "zai.glm-5",
+  "version": "glm-5"
+ },
+ "deepseek-v3.2": {
+  "in": 0.62,
+  "out": 1.85,
+  "vendor": "DeepSeek",
+  "model_id": "deepseek.v3.2",
+  "version": "deepseek-v3.2"
+ },
+ "mistral-large-3": {
+  "in": 0.5,
+  "out": 1.5,
+  "vendor": "Mistral",
+  "model_id": "mistral.mistral-large-3-675b-instruct",
+  "version": "mistral-large-3-675b-instruct"
+ },
+ "qwen3-next-80b": {
+  "in": 0.14,
+  "out": 1.2,
+  "vendor": "Alibaba",
+  "model_id": "qwen.qwen3-next-80b-a3b",
+  "version": "qwen3-next-80b-a3b"
+ },
+ "claude-haiku-4.5": {
+  "in": 1.1,
+  "out": 5.5,
+  "vendor": "Anthropic",
+  "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "version": "claude-haiku-4-5-20251001"
+ },
+ "gpt-oss-120b": {
+  "in": 0.15,
+  "out": 0.6,
+  "vendor": "OpenAI",
+  "model_id": "openai.gpt-oss-120b-1:0",
+  "version": "gpt-oss-120b"
+ },
+ "glm-4.7": {
+  "in": 0.6,
+  "out": 2.2,
+  "vendor": "Zhipu",
+  "model_id": "zai.glm-4.7",
+  "version": "glm-4.7"
+ },
+ "nova-2-lite": {
+  "in": 0.33,
+  "out": 2.75,
+  "vendor": "Amazon",
+  "model_id": "us.amazon.nova-2-lite-v1:0",
+  "version": "nova-2-lite-v1"
+ },
+ "gemma-3-27b": {
+  "in": 0.23,
+  "out": 0.38,
+  "vendor": "Google",
+  "model_id": "google.gemma-3-27b-it",
+  "version": "gemma-3-27b-it"
+ }
+}

@@ -1,0 +1,7 @@
+[claude-sonnet-5.5]     5/5 ok=5 err=0 noparse=2 throttle=0 tok_in=8,003 tok_out=5,616     31s
+DONE claude-sonnet-5.5: 5/5 ok, 0 errors, 2 unparsed, in=8,003 out=5,616 tokens, 31s
+DONE gpt-6.1-sol: 0/0 ok, 0 errors, 0 unparsed, in=0 out=0 tokens, 31s
+[kimi-k2.5        ]    48/48 ok=48 err=0 noparse=3 throttle=0 tok_in=53,372 tok_out=246,646    200s
+DONE kimi-k2.5: 48/48 ok, 0 errors, 3 unparsed, in=53,372 out=246,646 tokens, 200s
+[glm-5            ]    60/60 ok=60 err=0 noparse=1 throttle=0 tok_in=28,922 tok_out=226,831    216s
+DONE glm-5: 60/60 ok, 0 errors, 1 unparsed, in=28,922 out=226,831 tokens, 216s

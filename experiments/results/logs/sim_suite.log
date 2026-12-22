@@ -1,0 +1,158 @@
+
+A. Monte-Carlo conformance and pathology  (k=8, mu=1.25, n=200,000 per cell)
+ rho method         logLR|H=1    ECE  Brier    NLL    acc  slope
+ 0.0 capped_sum         9.173  0.001  0.010  0.035  0.987  1.057
+ 0.0 ess_capped         9.193  0.001  0.010  0.035  0.987  1.054
+ 0.0 ess_softcap_capped     6.225  0.003  0.010  0.036  0.987  1.159
+ 0.0 naive_sum         10.026  0.001  0.009  0.033  0.988  1.015
+ 0.0 ess               10.026  0.001  0.009  0.033  0.988  1.015
+ 0.0 ess_softcap        6.431  0.002  0.009  0.034  0.988  1.125
+ 0.0 bayes             10.026  0.001  0.009  0.033  0.988  1.015
+ 0.0 single             1.249  0.002  0.148  0.453  0.785  1.001
+ 0.0 mean               1.253  0.221  0.065  0.278  0.988  8.118
+ 0.0 majority           1.076  0.226  0.087  0.330  0.958  6.304
+     N_eff=8.000  max|ESS-Bayes|=1.1e-14
+ 0.1 capped_sum         9.161  0.019  0.034  0.127  0.957  0.618
+ 0.1 ess_capped         5.478  0.002  0.032  0.111  0.957  1.034
+ 0.1 ess_softcap_capped     4.029  0.008  0.032  0.114  0.957  1.158
+ 0.1 naive_sum         10.011  0.019  0.033  0.129  0.957  0.592
+ 0.1 ess                5.889  0.001  0.032  0.110  0.957  1.006
+ 0.1 ess_softcap        4.133  0.006  0.032  0.112  0.957  1.136
+ 0.1 bayes              5.889  0.001  0.032  0.110  0.957  1.006
+ 0.1 single             1.253  0.002  0.148  0.453  0.785  1.002
+ 0.1 mean               1.251  0.194  0.076  0.297  0.957  4.735
+ 0.1 majority           1.098  0.192  0.092  0.338  0.928  4.134
+     N_eff=4.706  max|ESS-Bayes|=5.3e-15
+ 0.3 capped_sum         9.104  0.070  0.085  0.408  0.898  0.337
+ 0.3 ess_capped         3.021  0.003  0.074  0.244  0.898  1.016
+ 0.3 ess_softcap_capped     2.363  0.014  0.074  0.249  0.898  1.159
+ 0.3 naive_sum          9.942  0.070  0.085  0.417  0.898  0.324
+ 0.3 ess                3.207  0.002  0.074  0.244  0.898  1.005
+ 0.3 ess_softcap        2.400  0.014  0.074  0.248  0.898  1.155
+ 0.3 bayes              3.207  0.002  0.074  0.244  0.898  1.005
+ 0.3 single             1.239  0.004  0.149  0.455  0.783  0.993
+ 0.3 mean               1.243  0.135  0.095  0.334  0.898  2.593
+ 0.3 majority           1.137  0.127  0.103  0.355  0.881  2.312
+     N_eff=2.581  max|ESS-Bayes|=8.9e-15
+ 0.5 capped_sum         9.148  0.112  0.125  0.737  0.855  0.231
+ 0.5 ess_capped         2.081  0.003  0.104  0.332  0.855  1.014
+ 0.5 ess_softcap_capped     1.674  0.018  0.104  0.338  0.855  1.166
+ 0.5 naive_sum          9.990  0.112  0.125  0.751  0.854  0.222
+ 0.5 ess                2.220  0.003  0.104  0.332  0.854  1.000
+ 0.5 ess_softcap        1.703  0.017  0.104  0.337  0.854  1.162
+ 0.5 bayes              2.220  0.003  0.104  0.332  0.854  1.000
+ 0.5 single             1.244  0.003  0.148  0.454  0.784  0.997
+ 0.5 mean               1.249  0.086  0.112  0.369  0.854  1.778
+ 0.5 majority           1.178  0.068  0.115  0.380  0.845  1.522
+     N_eff=1.778  max|ESS-Bayes|=3.6e-15
+ 0.7 capped_sum         9.104  0.146  0.158  1.069  0.821  0.176
+ 0.7 ess_capped         1.572  0.005  0.125  0.393  0.821  1.021
+ 0.7 ess_softcap_capped     1.286  0.021  0.126  0.399  0.821  1.176
+ 0.7 naive_sum          9.949  0.146  0.158  1.083  0.821  0.171
+ 0.7 ess                1.686  0.003  0.125  0.392  0.821  1.006
+ 0.7 ess_softcap        1.310  0.020  0.126  0.398  0.821  1.173
+ 0.7 bayes              1.686  0.003  0.125  0.392  0.821  1.006
+ 0.7 single             1.249  0.003  0.148  0.453  0.785  1.003
+ 0.7 mean               1.244  0.046  0.128  0.404  0.821  1.364
+ 0.7 majority           1.207  0.018  0.131  0.417  0.817  1.102
+     N_eff=1.356  max|ESS-Bayes|=2.7e-15
+ 0.8 capped_sum         9.129  0.160  0.172  1.251  0.807  0.156
+ 0.8 ess_capped         1.400  0.005  0.134  0.418  0.807  1.018
+ 0.8 ess_softcap_capped     1.153  0.021  0.135  0.424  0.807  1.174
+ 0.8 naive_sum          9.980  0.160  0.172  1.265  0.807  0.151
+ 0.8 ess                1.512  0.003  0.134  0.417  0.807  0.996
+ 0.8 ess_softcap        1.180  0.020  0.135  0.422  0.807  1.166
+ 0.8 bayes              1.512  0.003  0.134  0.417  0.807  0.996
+ 0.8 single             1.249  0.003  0.148  0.454  0.784  0.994
+ 0.8 mean               1.248  0.028  0.135  0.421  0.807  1.207
+ 0.8 majority           1.225  0.019  0.141  0.445  0.805  0.940
+     N_eff=1.212  max|ESS-Bayes|=3.6e-15
+ 0.9 capped_sum         9.194  0.170  0.181  1.399  0.798  0.142
+ 0.9 ess_capped         1.268  0.006  0.140  0.435  0.798  1.032
+ 0.9 ess_softcap_capped     1.050  0.023  0.141  0.441  0.798  1.190
+ 0.9 naive_sum         10.045  0.170  0.181  1.413  0.798  0.138
+ 0.9 ess                1.376  0.004  0.140  0.434  0.798  1.004
+ 0.9 ess_softcap        1.079  0.022  0.141  0.439  0.798  1.179
+ 0.9 bayes              1.376  0.004  0.140  0.434  0.798  1.004
+ 0.9 single             1.254  0.003  0.147  0.452  0.787  1.004
+ 0.9 mean               1.256  0.016  0.141  0.435  0.798  1.100
+ 0.9 majority           1.251  0.049  0.151  0.477  0.797  0.807
+     N_eff=1.096  max|ESS-Bayes|=3.6e-15
+
+B1. Correlation under-estimated at calibration time (k=8, mu=1.25): ESS vs ESS + soft cap
+ rho_cal rho_true   ESS: ECE    NLL    +cap: ECE    NLL   oracle NLL
+     0.1      0.1      0.001  0.111        0.006  0.113        0.111
+     0.1      0.3      0.047  0.289        0.042  0.269        0.243
+     0.1      0.5      0.089  0.492        0.084  0.426        0.334
+     0.1      0.7      0.123  0.684        0.118  0.561        0.392
+     0.1      0.9      0.149  0.882        0.145  0.685        0.436
+     0.3      0.3      0.002  0.244        0.013  0.248        0.244
+     0.3      0.5      0.043  0.350        0.031  0.338        0.330
+     0.3      0.7      0.078  0.460        0.066  0.425        0.393
+     0.3      0.9      0.105  0.559        0.094  0.498        0.434
+
+B2. Common-mode failure: with probability eps every channel reports the capped maximum for the WRONG label
+    (k=8, mu=1.25, rho=0.3 on clean items; aggregator calibrated on clean data)
+   eps   capped sum NLL  ESS NLL ESS+cap NLL   loss on a fooled item: capped / ESS / ESS+cap (nats)
+   0.0            0.413    0.245       0.249   0.00 / 0.00 / 0.00
+ 0.005            0.536    0.283       0.271   23.97 / 7.73 / 4.45
+  0.01            0.653    0.321       0.292   23.97 / 7.73 / 4.45
+  0.02            0.872    0.391       0.331   23.97 / 7.73 / 4.45
+  0.05            1.578    0.615       0.456   23.97 / 7.73 / 4.45
+    cap costs 0.0041 NLL on clean items and saves 3.28 nats on a fooled item: break-even eps = 0.0012
+
+C. Unequal channel strength: calibration slope (1 = calibrated, <1 over-confident, >1 under-confident)
+scenario                                                       N_eff | corr. form slope  kappa    ECE    NLL | strength-weighted slope    ECE    NLL | Bayes NLL
+constant rho=0.5, equal strength                                1.78 |            1.001  1.000  0.002  0.332 |                   1.001  0.002  0.332 |     0.332
+block (6 clones rho=0.8 + 2 indep.), equal strength             2.00 |            1.005  1.000  0.002  0.304 |                   1.005  0.002  0.304 |     0.193
+block, strong clones (mu=2) + weak indep. (mu=0.5)              2.00 |            0.851  0.852  0.017  0.283 |                   0.998  0.001  0.280 |     0.231
+block, weak clones (mu=0.5) + strong indep. (mu=2)              2.00 |            1.474  1.474  0.053  0.315 |                   0.999  0.002  0.298 |     0.161
+5 strong LLM-like (rho=0.9, mu=1.5) + 3 weak tools (mu=0.75)    2.46 |            0.864  0.862  0.016  0.299 |                   1.002  0.002  0.296 |     0.200
+
+D. Measurement pitfall: correlation estimated within label vs across the labeled mixture (k=8, mu=1.25)
+  rho |  within  N_eff    ECE    NLL |  mixture  closed  N_eff    ECE    NLL  slope
+  0.0 |  -0.000   8.01  0.001  0.035 |    0.385   0.385   2.17  0.085  0.116   3.66
+  0.1 |   0.100   4.71  0.001  0.111 |    0.446   0.446   1.94  0.084  0.173   2.43
+  0.3 |   0.300   2.58  0.002  0.245 |    0.568   0.569   1.61  0.059  0.269   1.61
+  0.5 |   0.500   1.78  0.001  0.332 |    0.692   0.692   1.37  0.037  0.340   1.30
+  0.7 |   0.699   1.36  0.003  0.392 |    0.815   0.815   1.19  0.019  0.394   1.14
+
+E. Agreement-gate false-trigger rate, |p_ord - sigma(S)| > 0.15 under Gaussian residuals
+operating point                    analytic Monte-Carlo
+(0.09, 0.08, 0.78)                    0.87%       0.87%
++30% sigma_ord                        4.29%       4.28%
++30% sigma_S                          2.24%       2.23%
++30% both                             4.35%       4.34%
+r = 0.50                              7.92%       7.88%
+
+F. Reverse-PageRank salience on a star (every premise supports one conclusion), d = 0.85
+  |C|  max salience  1/(|C|(1-d))  floor (1-d)/|C|
+    6         0.512         1.111           0.0250
+   10         0.490         0.667           0.0150
+   15         0.480         0.444           0.0100
+   20         0.474         0.333           0.0075
+   50         0.465         0.133           0.0030
+  100         0.462         0.067           0.0015
+chain |C|=6: terminal claim 0.252, first premise 0.061
+chain |C|=20: terminal claim 0.066, first premise 0.010
+
+G. Effective jury size N_eff = k / (1 + (k-1) rho) and the gain from one more juror
+  rho     k=1    k=2    k=3    k=4    k=5    k=8   k=12   k=16   k=32   k=64  ceiling
+  0.0    1.00   2.00   3.00   4.00   5.00   8.00  12.00  16.00  32.00  64.00      inf
+  0.1    1.00   1.82   2.50   3.08   3.57   4.71   5.71   6.40   7.80   8.77    10.00
+  0.2    1.00   1.67   2.14   2.50   2.78   3.33   3.75   4.00   4.44   4.71     5.00
+  0.3    1.00   1.54   1.88   2.11   2.27   2.58   2.79   2.91   3.11   3.22     3.33
+  0.5    1.00   1.33   1.50   1.60   1.67   1.78   1.85   1.88   1.94   1.97     2.00
+  0.7    1.00   1.18   1.25   1.29   1.32   1.36   1.38   1.39   1.41   1.42     1.43
+single-judge accuracy at mu=1.25: 0.7854;  panel accuracy Phi(sqrt(N_eff) z1):
+  rho=0.0: k=1:0.785 k=2:0.868 k=4:0.943 k=8:0.987 k=16:0.999 k=64:1.000  limit 1.000
+  rho=0.3: k=1:0.785 k=2:0.837 k=4:0.874 k=8:0.898 k=16:0.911 k=64:0.922  limit 0.926
+  rho=0.5: k=1:0.785 k=2:0.819 k=4:0.841 k=8:0.854 k=16:0.861 k=64:0.866  limit 0.868
+
+H. Same marginals and pairwise correlation 0.3, different joint law (k=8, mu=1.25): Eq. (2) with the estimated correlation
+   estimated rho 0.299, N_eff 2.59; one member: accuracy 0.786, calibration slope 1.01
+   mixture (common draw on 30% of items)  acc 0.9266  ECE 0.0252  NLL 0.2464  slope 0.908
+   jointly Gaussian                       acc 0.8984  ECE 0.0015  NLL 0.2427  slope 1.004
+   accuracy: analytic for the mixture 0.9267; Eq. (4) from the pairwise correlation 0.8980
+
+wrote results/sim_results.json
